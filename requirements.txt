@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+opencv-python-headless==4.11.0.86
+numpy==2.2.4
+python-multipart==0.0.20
